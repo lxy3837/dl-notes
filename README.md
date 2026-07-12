@@ -1,98 +1,98 @@
 # dl-notes
 
-深度学习学习笔记与实践代码仓库
+Deep Learning Notes and Practice Code Repository
 
-## 📚 项目介绍
+## Project Introduction
 
-本仓库是我的深度学习学习笔记和实践代码集合，旨在记录学习过程中的知识点、实践经验和代码示例。通过整理和分享这些内容，希望能够帮助自己巩固知识，同时也为其他学习深度学习的同学提供参考。
+This repository contains my deep learning learning notes and practice code. It aims to record knowledge points, practical experiences, and code examples during the learning process. By organizing and sharing these contents, I hope to consolidate my knowledge and provide references for other students learning deep learning.
 
-## 📁 项目结构
+## Project Structure
 
 ```
 dl-notes/
-├── src/                 # 源码目录
-│   ├── 1.data_preprocessing/    # 数据预处理相关文件
-│   │   ├── data_preprocessing.py    # 数据预处理脚本
-│   │   └── data_preprocessing.md    # 脚本说明文档
-│   └── 2.tensor_basics/            # Tensor基础操作相关文件
-│       ├── tensor_basics.py        # Tensor基础操作脚本
-│       └── tensor_basics.md        # 脚本说明文档
-├── data/                # 数据目录
-├── pytorch/             # PyTorch学习资料
-├── tensorflow/          # TensorFlow学习资料
-├── mxnet/               # MXNet学习资料
-├── paddle/              # PaddlePaddle学习资料
-└── README.md            # 项目说明
+├── src/                 # Source code directory
+│   ├── 1.data_preprocessing/    # Data preprocessing related files
+│   │   ├── data_preprocessing.py    # Data preprocessing script
+│   │   └── data_preprocessing.md    # Script documentation
+│   └── 2.tensor_basics/            # Tensor basic operations related files
+│       ├── tensor_basics.py        # Tensor basic operations script
+│       └── tensor_basics.md        # Script documentation
+├── data/                # Data directory
+├── pytorch/             # PyTorch learning materials
+├── tensorflow/          # TensorFlow learning materials
+├── mxnet/               # MXNet learning materials
+├── paddle/              # PaddlePaddle learning materials
+└── README.md            # Project description
 ```
 
-## ✨ 主要内容
+## Main Contents
 
-### 1. 数据预处理 (data_preprocessing)
-- 数据读取和展示
-- 缺失值处理方法（均值填充、中位数填充、众数填充等）
-- 分类型数据处理（独热编码）
-- 数据类型转换
-- 将数据转换为PyTorch Tensor
+### 1. Data Preprocessing (data_preprocessing)
+- Data reading and display
+- Missing value handling methods (mean fill, median fill, mode fill, etc.)
+- Categorical data processing (one-hot encoding)
+- Data type conversion
+- Convert data to PyTorch Tensor
 
-### 2. Tensor基础操作 (tensor_basics)
-- 创建标量Tensor和一维Tensor序列
-- Tensor基本数学运算（加减乘除、幂运算）
-- Tensor的索引和切片
-- Tensor的形状操作
+### 2. Tensor Basic Operations (tensor_basics)
+- Create scalar tensors and 1D tensor sequences
+- Basic tensor mathematical operations (addition, subtraction, multiplication, division, power)
+- Tensor indexing and slicing
+- Tensor shape operations
 
-## 🛠️ 技术栈
+## Technology Stack
 
 - Python 3.x
 - PyTorch
 - Pandas
 - NumPy
 
-## 🚀 快速开始
+## Quick Start
 
-1. 克隆仓库：
+1. Clone the repository:
    ```bash
    git clone https://github.com/lxy3837/dl-notes.git
    cd dl-notes
    ```
 
-2. 安装依赖：
+2. Install dependencies:
    ```bash
    pip install pandas torch numpy
    ```
 
-3. 运行示例脚本：
+3. Run example scripts:
    ```bash
-   # 运行数据预处理脚本
+   # Run data preprocessing script
    python src/1.data_preprocessing/data_preprocessing.py
    
-   # 运行Tensor基础操作脚本
+   # Run tensor basics script
    python src/2.tensor_basics/tensor_basics.py
    ```
 
-## 📖 学习路径
+## Learning Path
 
-1. **数据预处理**：学习如何处理和准备数据
-2. **Tensor基础**：掌握PyTorch的基本数据结构
-3. **神经网络**：学习构建和训练神经网络
-4. **高级技术**：探索深度学习的高级概念和技术
+1. **Data Preprocessing**: Learn how to process and prepare data
+2. **Tensor Basics**: Master PyTorch's basic data structures
+3. **Neural Networks**: Learn to build and train neural networks
+4. **Advanced Techniques**: Explore advanced deep learning concepts and techniques
 
-## 📝 笔记说明
+## Notes Description
 
-每个脚本都配有详细的说明文档（.md文件），包含：
-- 代码详细解释
-- 函数工作原理深度解析
-- 常见问题解答
-- 实战案例和扩展应用
-- 专业名词解释
+Each script is accompanied by detailed documentation (.md files), including:
+- Detailed code explanations
+- Deep analysis of function working principles
+- Frequently asked questions
+- Practical cases and extended applications
+- Professional terminology explanations
 
-## 🤝 贡献
+## Contribution
 
-欢迎提出问题和建议！如果你有任何改进意见或想要分享学习经验，欢迎提交Issue或Pull Request。
+Welcome to ask questions and make suggestions! If you have any improvement suggestions or want to share learning experiences, please submit Issues or Pull Requests.
 
-## 📄 许可证
+## License
 
-本项目采用 MIT 许可证。
+This project is licensed under the MIT License.
 
-## 🌟 致谢
+## Acknowledgments
 
-感谢《动手学深度学习》（Dive into Deep Learning）课程提供的学习资源和示例代码。
+Thanks to the "Dive into Deep Learning" course for providing learning resources and example code.
